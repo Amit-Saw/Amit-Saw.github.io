@@ -1,8 +1,8 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#F4F1E8"><link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/instrument-serif.woff2" crossorigin="anonymous" data-theme-display-font><link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/inter.woff2" crossorigin="anonymous"><script>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#F4F1E8"><link rel="preload" as="font" type="font/woff2" href="/_astro/instrument-serif.DKMiL14s.woff2" crossorigin="anonymous" data-theme-display-font><link rel="preload" as="font" type="font/woff2" href="/_astro/inter.Dx4kXJAl.woff2" crossorigin="anonymous"><script>
 (function () {
   var STORAGE_KEY = 'lumen-theme';
   var colors = {"paper":"#F4F1E8","graphite":"#111214","obsidian":"#0C0B09","aurora":"#0B1020"};
-  var fonts = {"paper":"instrument-serif.woff2","graphite":"geist.woff2","obsidian":"fraunces.woff2","aurora":"space-grotesk.woff2"};
+  var fonts = {"paper":"/_astro/instrument-serif.DKMiL14s.woff2","graphite":"/_astro/geist.BgDaEnEv.woff2","obsidian":"/_astro/fraunces.ukD16Tqj.woff2","aurora":"/_astro/space-grotesk.BhU9QXUp.woff2"};
   var media = window.matchMedia('(prefers-color-scheme: dark)');
   var root = document.documentElement;
 
@@ -24,7 +24,7 @@
     if (!file) return;
     var link = document.querySelector('link[data-theme-display-font]');
     if (!link) return;
-    link.setAttribute('href', '/src/assets/fonts/' + file);
+    link.setAttribute('href', file);
   }
   function apply(choice) {
     var resolved = resolve(choice);
